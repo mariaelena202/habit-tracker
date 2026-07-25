@@ -4,8 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daily Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <main class="container">
+        <header>
+            <h1>Today's Plan</h1>
+        </header>
+
+        <section class="tasks-section">
+            <ul id="tasksList" class="tasks-list">
+                <li class="task-item">
+                    <input type="checkbox" class="task-checkbox">
+                    <label class="task-label">Morning Yoga</label>
+                    <button class="delete-btn">Delete</button>
+                </li>
+                <li class="task-item">
+                    <input type="checkbox" class="task-checkbox">
+                    <label class="task-label">Wait 30 mins before breakfast</label>
+                    <button class="delete-btn">Delete</button>
+                </li>
+                <li class="task-item">
+                    <input type="checkbox" class="task-checkbox">
+                    <label class="task-label">Drink Kefir</label>
+                    <button class="delete-btn">Delete</button>
+                </li>
+            </ul>
+        </section>
+
+        <section class="input-section">
+            <div class="input-container">
+                <input type="text" id="taskInput" class="task-input" placeholder="Add a new task...">
+                <button id="addBtn" class="add-btn">Add task</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
